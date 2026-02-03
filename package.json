@@ -1,0 +1,39 @@
+{
+  "name": "backend-deploy-demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node dist/main.js",
+    "start:dev": "nest start --watch",
+    "build": "nest build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sarkiisov/backend-deploy-demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sarkiisov/backend-deploy-demo/issues"
+  },
+  "homepage": "https://github.com/sarkiisov/backend-deploy-demo#readme",
+  "dependencies": {
+    "@nestjs/common": "^11.1.13",
+    "@nestjs/config": "^4.0.2",
+    "@nestjs/core": "^11.1.13",
+    "@nestjs/platform-express": "^11.1.13",
+    "@nestjs/typeorm": "^11.0.0",
+    "pg": "^8.18.0",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "typeorm": "^0.3.28"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^11.0.16",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
