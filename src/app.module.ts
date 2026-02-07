@@ -6,7 +6,6 @@ import { CounterModule } from "./counter/counter.module";
 @Module({
   imports: [
     ConfigModule.forRoot({ isGlobal: true }),
-
     TypeOrmModule.forRoot({
       type: "postgres",
       host: process.env.DB_HOST || "postgres",
@@ -17,7 +16,6 @@ import { CounterModule } from "./counter/counter.module";
       autoLoadEntities: true,
       synchronize: true,
     }),
-
     CounterModule,
   ],
 })

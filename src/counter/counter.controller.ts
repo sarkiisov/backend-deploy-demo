@@ -9,6 +9,6 @@ export class CounterController {
   async getCounter() {
     const value = await this.counterService.increment();
 
-    return { counter: value };
+    return { counter: value, message: "Hello from ITMO" };
   }
 }

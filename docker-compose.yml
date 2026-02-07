@@ -1,5 +1,5 @@
 services:
-  api:
+  backend:
     build: .
     container_name: nest-counter-app
     ports:
